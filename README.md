@@ -117,6 +117,7 @@
 | [3131-find-the-integer-added-to-array-i](https://github.com/pragativele/Leetcode-Solutions/tree/master/3131-find-the-integer-added-to-array-i) |
 | [3162-find-the-number-of-good-pairs-i](https://github.com/pragativele/Leetcode-Solutions/tree/master/3162-find-the-number-of-good-pairs-i) |
 | [3194-minimum-average-of-smallest-and-largest-elements](https://github.com/pragativele/Leetcode-Solutions/tree/master/3194-minimum-average-of-smallest-and-largest-elements) |
+| [3232-find-if-digit-game-can-be-won](https://github.com/pragativele/Leetcode-Solutions/tree/master/3232-find-if-digit-game-can-be-won) |
 | [3264-final-array-state-after-k-multiplication-operations-i](https://github.com/pragativele/Leetcode-Solutions/tree/master/3264-final-array-state-after-k-multiplication-operations-i) |
 | [3285-find-indices-of-stable-mountains](https://github.com/pragativele/Leetcode-Solutions/tree/master/3285-find-indices-of-stable-mountains) |
 | [3432-count-partitions-with-even-sum-difference](https://github.com/pragativele/Leetcode-Solutions/tree/master/3432-count-partitions-with-even-sum-difference) |
@@ -248,6 +249,7 @@
 | [2579-count-total-number-of-colored-cells](https://github.com/pragativele/Leetcode-Solutions/tree/master/2579-count-total-number-of-colored-cells) |
 | [2652-sum-multiples](https://github.com/pragativele/Leetcode-Solutions/tree/master/2652-sum-multiples) |
 | [3099-harshad-number](https://github.com/pragativele/Leetcode-Solutions/tree/master/3099-harshad-number) |
+| [3232-find-if-digit-game-can-be-won](https://github.com/pragativele/Leetcode-Solutions/tree/master/3232-find-if-digit-game-can-be-won) |
 | [3264-final-array-state-after-k-multiplication-operations-i](https://github.com/pragativele/Leetcode-Solutions/tree/master/3264-final-array-state-after-k-multiplication-operations-i) |
 | [3270-find-the-key-of-the-numbers](https://github.com/pragativele/Leetcode-Solutions/tree/master/3270-find-the-key-of-the-numbers) |
 | [3370-smallest-number-with-all-set-bits](https://github.com/pragativele/Leetcode-Solutions/tree/master/3370-smallest-number-with-all-set-bits) |
