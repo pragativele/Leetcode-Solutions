@@ -133,6 +133,7 @@
 | [3838-weighted-word-mapping](https://github.com/pragativele/Leetcode-Solutions/tree/master/3838-weighted-word-mapping) |
 | [3895-count-digit-appearances](https://github.com/pragativele/Leetcode-Solutions/tree/master/3895-count-digit-appearances) |
 | [3903-smallest-stable-index-i](https://github.com/pragativele/Leetcode-Solutions/tree/master/3903-smallest-stable-index-i) |
+| [4020-elevator-requests-i](https://github.com/pragativele/Leetcode-Solutions/tree/master/4020-elevator-requests-i) |
 ## Hash Table
 |  |
 | ------- |
@@ -370,6 +371,7 @@
 | [3264-final-array-state-after-k-multiplication-operations-i](https://github.com/pragativele/Leetcode-Solutions/tree/master/3264-final-array-state-after-k-multiplication-operations-i) |
 | [3498-reverse-degree-of-a-string](https://github.com/pragativele/Leetcode-Solutions/tree/master/3498-reverse-degree-of-a-string) |
 | [3838-weighted-word-mapping](https://github.com/pragativele/Leetcode-Solutions/tree/master/3838-weighted-word-mapping) |
+| [4020-elevator-requests-i](https://github.com/pragativele/Leetcode-Solutions/tree/master/4020-elevator-requests-i) |
 ## Divide and Conquer
 |  |
 | ------- |
