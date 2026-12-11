@@ -104,6 +104,7 @@
 | [2553-separate-the-digits-in-an-array](https://github.com/pragativele/Leetcode-Solutions/tree/master/2553-separate-the-digits-in-an-array) |
 | [2570-merge-two-2d-arrays-by-summing-values](https://github.com/pragativele/Leetcode-Solutions/tree/master/2570-merge-two-2d-arrays-by-summing-values) |
 | [2610-convert-an-array-into-a-2d-array-with-conditions](https://github.com/pragativele/Leetcode-Solutions/tree/master/2610-convert-an-array-into-a-2d-array-with-conditions) |
+| [2678-number-of-senior-citizens](https://github.com/pragativele/Leetcode-Solutions/tree/master/2678-number-of-senior-citizens) |
 | [2733-neither-minimum-nor-maximum](https://github.com/pragativele/Leetcode-Solutions/tree/master/2733-neither-minimum-nor-maximum) |
 | [2744-find-maximum-number-of-string-pairs](https://github.com/pragativele/Leetcode-Solutions/tree/master/2744-find-maximum-number-of-string-pairs) |
 | [2778-sum-of-squares-of-special-elements](https://github.com/pragativele/Leetcode-Solutions/tree/master/2778-sum-of-squares-of-special-elements) |
@@ -321,6 +322,7 @@
 | [2259-remove-digit-from-number-to-maximize-result](https://github.com/pragativele/Leetcode-Solutions/tree/master/2259-remove-digit-from-number-to-maximize-result) |
 | [2351-first-letter-to-appear-twice](https://github.com/pragativele/Leetcode-Solutions/tree/master/2351-first-letter-to-appear-twice) |
 | [2391-minimum-amount-of-time-to-collect-garbage](https://github.com/pragativele/Leetcode-Solutions/tree/master/2391-minimum-amount-of-time-to-collect-garbage) |
+| [2678-number-of-senior-citizens](https://github.com/pragativele/Leetcode-Solutions/tree/master/2678-number-of-senior-citizens) |
 | [2716-minimize-string-length](https://github.com/pragativele/Leetcode-Solutions/tree/master/2716-minimize-string-length) |
 | [2744-find-maximum-number-of-string-pairs](https://github.com/pragativele/Leetcode-Solutions/tree/master/2744-find-maximum-number-of-string-pairs) |
 | [3090-maximum-length-substring-with-two-occurrences](https://github.com/pragativele/Leetcode-Solutions/tree/master/3090-maximum-length-substring-with-two-occurrences) |
