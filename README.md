@@ -340,6 +340,7 @@
 | [3541-find-most-frequent-vowel-and-consonant](https://github.com/pragativele/Leetcode-Solutions/tree/master/3541-find-most-frequent-vowel-and-consonant) |
 | [3746-minimum-string-length-after-balanced-removals](https://github.com/pragativele/Leetcode-Solutions/tree/master/3746-minimum-string-length-after-balanced-removals) |
 | [3838-weighted-word-mapping](https://github.com/pragativele/Leetcode-Solutions/tree/master/3838-weighted-word-mapping) |
+| [3884-first-matching-character-from-both-ends](https://github.com/pragativele/Leetcode-Solutions/tree/master/3884-first-matching-character-from-both-ends) |
 | [3992-rearrange-string-to-avoid-character-pair](https://github.com/pragativele/Leetcode-Solutions/tree/master/3992-rearrange-string-to-avoid-character-pair) |
 ## Bit Manipulation
 |  |
@@ -748,6 +749,7 @@
 | [2570-merge-two-2d-arrays-by-summing-values](https://github.com/pragativele/Leetcode-Solutions/tree/master/2570-merge-two-2d-arrays-by-summing-values) |
 | [3069-distribute-elements-into-two-arrays-i](https://github.com/pragativele/Leetcode-Solutions/tree/master/3069-distribute-elements-into-two-arrays-i) |
 | [3194-minimum-average-of-smallest-and-largest-elements](https://github.com/pragativele/Leetcode-Solutions/tree/master/3194-minimum-average-of-smallest-and-largest-elements) |
+| [3884-first-matching-character-from-both-ends](https://github.com/pragativele/Leetcode-Solutions/tree/master/3884-first-matching-character-from-both-ends) |
 | [3992-rearrange-string-to-avoid-character-pair](https://github.com/pragativele/Leetcode-Solutions/tree/master/3992-rearrange-string-to-avoid-character-pair) |
 ## Brainteaser
 |  |
