@@ -160,6 +160,7 @@
 | [0697-degree-of-an-array](https://github.com/pragativele/Leetcode-Solutions/tree/master/0697-degree-of-an-array) |
 | [0705-design-hashset](https://github.com/pragativele/Leetcode-Solutions/tree/master/0705-design-hashset) |
 | [0961-n-repeated-element-in-size-2n-array](https://github.com/pragativele/Leetcode-Solutions/tree/master/0961-n-repeated-element-in-size-2n-array) |
+| [1171-remove-zero-sum-consecutive-nodes-from-linked-list](https://github.com/pragativele/Leetcode-Solutions/tree/master/1171-remove-zero-sum-consecutive-nodes-from-linked-list) |
 | [1207-unique-number-of-occurrences](https://github.com/pragativele/Leetcode-Solutions/tree/master/1207-unique-number-of-occurrences) |
 | [1261-find-elements-in-a-contaminated-binary-tree](https://github.com/pragativele/Leetcode-Solutions/tree/master/1261-find-elements-in-a-contaminated-binary-tree) |
 | [1636-sort-array-by-increasing-frequency](https://github.com/pragativele/Leetcode-Solutions/tree/master/1636-sort-array-by-increasing-frequency) |
@@ -199,6 +200,7 @@
 | [0328-odd-even-linked-list](https://github.com/pragativele/Leetcode-Solutions/tree/master/0328-odd-even-linked-list) |
 | [0445-add-two-numbers-ii](https://github.com/pragativele/Leetcode-Solutions/tree/master/0445-add-two-numbers-ii) |
 | [0705-design-hashset](https://github.com/pragativele/Leetcode-Solutions/tree/master/0705-design-hashset) |
+| [1171-remove-zero-sum-consecutive-nodes-from-linked-list](https://github.com/pragativele/Leetcode-Solutions/tree/master/1171-remove-zero-sum-consecutive-nodes-from-linked-list) |
 | [1670-design-front-middle-back-queue](https://github.com/pragativele/Leetcode-Solutions/tree/master/1670-design-front-middle-back-queue) |
 ## Design
 |  |
