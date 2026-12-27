@@ -243,6 +243,7 @@
 | [0728-self-dividing-numbers](https://github.com/pragativele/Leetcode-Solutions/tree/master/0728-self-dividing-numbers) |
 | [0762-prime-number-of-set-bits-in-binary-representation](https://github.com/pragativele/Leetcode-Solutions/tree/master/0762-prime-number-of-set-bits-in-binary-representation) |
 | [0877-stone-game](https://github.com/pragativele/Leetcode-Solutions/tree/master/0877-stone-game) |
+| [1025-divisor-game](https://github.com/pragativele/Leetcode-Solutions/tree/master/1025-divisor-game) |
 | [1281-subtract-the-product-and-sum-of-digits-of-an-integer](https://github.com/pragativele/Leetcode-Solutions/tree/master/1281-subtract-the-product-and-sum-of-digits-of-an-integer) |
 | [1295-find-numbers-with-even-number-of-digits](https://github.com/pragativele/Leetcode-Solutions/tree/master/1295-find-numbers-with-even-number-of-digits) |
 | [1323-maximum-69-number](https://github.com/pragativele/Leetcode-Solutions/tree/master/1323-maximum-69-number) |
@@ -436,6 +437,7 @@
 | [0338-counting-bits](https://github.com/pragativele/Leetcode-Solutions/tree/master/0338-counting-bits) |
 | [0542-01-matrix](https://github.com/pragativele/Leetcode-Solutions/tree/master/0542-01-matrix) |
 | [0877-stone-game](https://github.com/pragativele/Leetcode-Solutions/tree/master/0877-stone-game) |
+| [1025-divisor-game](https://github.com/pragativele/Leetcode-Solutions/tree/master/1025-divisor-game) |
 | [1162-as-far-from-land-as-possible](https://github.com/pragativele/Leetcode-Solutions/tree/master/1162-as-far-from-land-as-possible) |
 | [1526-minimum-number-of-increments-on-subarrays-to-form-a-target-array](https://github.com/pragativele/Leetcode-Solutions/tree/master/1526-minimum-number-of-increments-on-subarrays-to-form-a-target-array) |
 | [1653-minimum-deletions-to-make-string-balanced](https://github.com/pragativele/Leetcode-Solutions/tree/master/1653-minimum-deletions-to-make-string-balanced) |
@@ -778,6 +780,7 @@
 |  |
 | ------- |
 | [0292-nim-game](https://github.com/pragativele/Leetcode-Solutions/tree/master/0292-nim-game) |
+| [1025-divisor-game](https://github.com/pragativele/Leetcode-Solutions/tree/master/1025-divisor-game) |
 | [2396-strictly-palindromic-number](https://github.com/pragativele/Leetcode-Solutions/tree/master/2396-strictly-palindromic-number) |
 ## Enumeration
 |  |
@@ -900,6 +903,7 @@
 | ------- |
 | [0292-nim-game](https://github.com/pragativele/Leetcode-Solutions/tree/master/0292-nim-game) |
 | [0877-stone-game](https://github.com/pragativele/Leetcode-Solutions/tree/master/0877-stone-game) |
+| [1025-divisor-game](https://github.com/pragativele/Leetcode-Solutions/tree/master/1025-divisor-game) |
 | [1561-maximum-number-of-coins-you-can-get](https://github.com/pragativele/Leetcode-Solutions/tree/master/1561-maximum-number-of-coins-you-can-get) |
 ## Heap (Priority Queue)
 |  |
@@ -1061,6 +1065,7 @@
 |  |
 | ------- |
 | [0292-nim-game](https://github.com/pragativele/Leetcode-Solutions/tree/master/0292-nim-game) |
+| [1025-divisor-game](https://github.com/pragativele/Leetcode-Solutions/tree/master/1025-divisor-game) |
 ## Pigeonhole Principle
 |  |
 | ------- |
