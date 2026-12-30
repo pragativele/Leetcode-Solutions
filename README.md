@@ -345,6 +345,7 @@
 | [2678-number-of-senior-citizens](https://github.com/pragativele/Leetcode-Solutions/tree/master/2678-number-of-senior-citizens) |
 | [2716-minimize-string-length](https://github.com/pragativele/Leetcode-Solutions/tree/master/2716-minimize-string-length) |
 | [2744-find-maximum-number-of-string-pairs](https://github.com/pragativele/Leetcode-Solutions/tree/master/2744-find-maximum-number-of-string-pairs) |
+| [3019-number-of-changing-keys](https://github.com/pragativele/Leetcode-Solutions/tree/master/3019-number-of-changing-keys) |
 | [3090-maximum-length-substring-with-two-occurrences](https://github.com/pragativele/Leetcode-Solutions/tree/master/3090-maximum-length-substring-with-two-occurrences) |
 | [3110-score-of-a-string](https://github.com/pragativele/Leetcode-Solutions/tree/master/3110-score-of-a-string) |
 | [3498-reverse-degree-of-a-string](https://github.com/pragativele/Leetcode-Solutions/tree/master/3498-reverse-degree-of-a-string) |
