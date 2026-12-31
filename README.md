@@ -1043,6 +1043,7 @@
 | [0547-number-of-provinces](https://github.com/pragativele/Leetcode-Solutions/tree/master/0547-number-of-provinces) |
 | [0785-is-graph-bipartite](https://github.com/pragativele/Leetcode-Solutions/tree/master/0785-is-graph-bipartite) |
 | [0886-possible-bipartition](https://github.com/pragativele/Leetcode-Solutions/tree/master/0886-possible-bipartition) |
+| [1791-find-center-of-star-graph](https://github.com/pragativele/Leetcode-Solutions/tree/master/1791-find-center-of-star-graph) |
 | [1971-find-if-path-exists-in-graph](https://github.com/pragativele/Leetcode-Solutions/tree/master/1971-find-if-path-exists-in-graph) |
 ## Doubly-Linked List
 |  |
